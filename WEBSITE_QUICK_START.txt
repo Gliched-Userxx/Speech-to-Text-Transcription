@@ -1,0 +1,134 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                  🌐 AUDIO TRANSCRIBER WEBSITE                             ║
+║                    Quick Start (Copy & Paste)                             ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+📥 DOWNLOAD THESE FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+From the links above:
+  1. app.py
+  2. requirements.txt
+  3. templates/index.html (create templates folder first)
+
+Save to: "Speech to text transcription" folder in Downloads
+
+
+🔧 INSTALLATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Open terminal/command prompt in your folder
+
+2. Install libraries (one time):
+   
+   pip install Flask SpeechRecognition pydub
+
+   OR:
+   
+   pip install -r requirements.txt
+
+
+🚀 RUN THE SERVER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. Start the server:
+
+   python app.py
+
+You should see:
+   ✅ Server starting...
+   📍 Open your browser: http://localhost:5000
+
+
+🌐 OPEN IN BROWSER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4. Click or paste in browser:
+
+   http://localhost:5000
+
+That's it! Beautiful web interface loads.
+
+
+📋 HOW TO USE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Click upload box or drag & drop audio file
+2. Click "Transcribe" button
+3. Wait for processing (30 sec for 1 min audio)
+4. Copy result or download as .txt file
+5. Done! 🎉
+
+
+⚙️ FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Beautiful modern UI
+✅ Drag & drop upload
+✅ Supports WAV, MP3, FLAC, OGG
+✅ Copy to clipboard
+✅ Download as .txt file
+✅ Error messages
+✅ Mobile friendly
+✅ Works on local network
+
+
+🛑 STOP SERVER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+When done, press in terminal:
+
+  Ctrl + C  (or Cmd + C on Mac)
+
+
+🚨 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+"ModuleNotFoundError":
+  pip install Flask
+
+"Port 5000 already in use":
+  Change port in app.py line 86
+  Change 5000 to 5001, 8000, etc.
+
+"Speech not recognized":
+  Use clearer audio file
+  Reduce background noise
+
+"API Error: Forbidden":
+  Check internet connection
+  Try again after a minute
+
+
+💡 TIPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Use WAV format for best results
+✓ Keep audio files under 25 MB
+✓ Clear speech + quiet environment = better accuracy
+✓ Works on phone/other devices on same network
+
+
+📖 MORE INFO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Read WEBSITE_SETUP.md for:
+  - Detailed setup instructions
+  - API endpoints
+  - Customization options
+  - Security notes
+  - Performance tips
+
+
+🎉 YOU'RE READY!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Quick summary:
+  1. pip install Flask SpeechRecognition pydub
+  2. python app.py
+  3. Visit http://localhost:5000
+  4. Upload audio and transcribe!
+
+Questions? See WEBSITE_SETUP.md
+Happy transcribing! 🚀
